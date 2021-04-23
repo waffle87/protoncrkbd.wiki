@@ -5,7 +5,7 @@ The [PCB](https://github.com/foostan/crkbd.git) has been modified to accomodate 
 * Moving the LED data line to a pin with a general purpose time or similar (ADC3-12/B0).
 * Pull-up resistors between VCC and Serial Data (4.7k).
 ### Other changes that weren't required:
-* Redo RGB by removing underglow and adding better support (jumpers) for underglow RGB strips. (needs testing)
+* Redo RGB by removing underglow and adding better support (jumpers) for underglow RGB strips.
 * Added AST1109MLTRQ speaker footprints. (needs testing) 
 * Added two EC-11 rotary encoder positions. 
 
