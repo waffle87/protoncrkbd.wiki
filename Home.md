@@ -1,3 +1,4 @@
+* [Build Guide](https://github.com/ItsWaffIe/waffle_corne/wiki/Build-Log)
 * Thank you to [Drashna](https://github.com/drashna) & [Tzarc](https://github.com/tzarc) for all the help on this project.
 ## PCB Info. 
 The [PCB](https://github.com/foostan/crkbd.git) has been modified to accomodate the STM32F303 based [Proton-C](https://qmk.fm/proton-c/) microcontroller. Some of these changes include: 
