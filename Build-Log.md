@@ -8,7 +8,7 @@ Item | Count
 [EC11 Rotary Encoders](https://www.digikey.com/en/products/detail/bourns-inc/PEC11R-4025F-S0024/4699199) | 2 
 [PJ320A TRRS Jack](https://www.aliexpress.com/item/4000661212458.html) | 2
 [Reset Switch](https://www.aliexpress.com/item/1255399892.html) | 2 
-[4.7k Pullup Resistors](https://www.aliexpress.com/item/32979849787.html) | 2
+[4.7k Pullup Resistors](https://www.aliexpress.com/item/32979849787.html) (4K7 one) | 2
 [AST1109MLTRQ Speakers](https://www.aliexpress.com/item/32558833519.html) | 2
 [128x32 OLED Display](https://www.aliexpress.com/item/32794209149.html) | 2 
 
