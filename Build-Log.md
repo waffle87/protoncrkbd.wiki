@@ -1,4 +1,3 @@
-# Build Log
 ## Parts 
 Item | Count 
 ------------ | -------------
@@ -14,3 +13,11 @@ Item | Count
 [128x32 OLED Display](https://www.aliexpress.com/item/32794209149.html) | 2 
 
 ## Building
+### LEDs
+* Bridge jumper like this to use only per-key LEDs. Bridge other pad to use per-key LEDs coming from an LED strip. 
+* Notched corner of LED ➔ Outlined pad on PCB. Note, the LEDs **are not consistently oriented** throughout the PCB. 
+* WS2812 RGB Strip Header
+    * D = Data 
+    * G = GND
+    * V = VCC 
+* If you want to use an RGB strip and per-key LEDs, bridge the proper jumper as described above and run a small piece of wire from the data out pad on your RGB strip to the pin near the Bongo cat. 
