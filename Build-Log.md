@@ -11,9 +11,10 @@ Item | Count
 [4.7k Pullup Resistors](https://www.aliexpress.com/item/32979849787.html) (4K7 one) | 2
 [AST1109MLTRQ Speakers](https://www.aliexpress.com/item/32558833519.html) | 2
 [128x32 OLED Display](https://www.aliexpress.com/item/32794209149.html) | 2 
+Pimoroni Trackball [UK](https://shop.pimoroni.com/products/trackball-breakout) [EU](https://splitkb.com/collections/keyboard-parts/products/trackball-breakout) [NA](https://www.digikey.com/en/products/detail/pimoroni-ltd/PIM447/10246389) | 1
 
 ## Building
-### LEDs
+### LEDs (optional)
 * Bridge jumper like this to use only per-key LEDs. Bridge other pad to use per-key LEDs coming from an LED strip. 
 * Notched corner of LED ➔ Outlined pad on PCB. Note, the LEDs **are not consistently oriented** throughout the PCB. 
 * WS2812 RGB Strip Header
@@ -21,3 +22,16 @@ Item | Count
     * G = GND
     * V = VCC 
 * If you want to use an RGB strip and per-key LEDs, bridge the proper jumper as described above and run a small piece of wire from the data out pad on your RGB strip to the pin near the Bongo cat. 
+### Diodes, Resistors, & Kailh Sockets
+* Diodes have polarity; pay attention to orientation. 
+* Tin one pad with solder.
+* Reflow solder while placing diode on the PCB.
+* Solder other diode pad. 
+* Resistors do not have polarity. Solder in position. 
+* Place hotswap sockets in place and apply solder liberally. Pay attention to the orientation. 
+### Controllers & OLEDs
+**Flash your controllers before soldering.** [Firmware](https://github.com/ItsWaffIe/qmk_firmware/tree/waffle/keyboards/crkbd/rev1/common/keymaps/arm)
+* Solder controllers in first (face down).
+* Solder OLED displays in after. 
+### Encoders (optional)
+* Solder in applicable positions. Careful not to bridge the encoder pins with the LED pads below. 

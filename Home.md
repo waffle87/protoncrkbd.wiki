@@ -9,7 +9,7 @@ The [PCB](https://github.com/foostan/crkbd.git) has been modified to accomodate 
 * Redo RGB by removing underglow and adding better support (jumpers) for underglow RGB strips.
 * Added AST1109MLTRQ speaker footprints.
 * Added two EC-11 rotary encoder positions. 
-
+* Added Pimoroni Trackball support thanks to [MangoIV](https://github.com/MangoIV) for the footprint. 
 ## Firmware Info. 
 * Remove the `rules.mk` file in `crkbd/rev1`
 * Work in the `crkbd/rev1/common/keymaps` folder as the legacy code will not work. 
