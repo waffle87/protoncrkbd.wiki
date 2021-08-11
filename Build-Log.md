@@ -33,7 +33,7 @@ Pimoroni Trackball [UK](https://shop.pimoroni.com/products/trackball-breakout) [
 * Resistors do not have polarity. Solder in position. 
 * Place hotswap sockets in place and apply solder liberally. Pay attention to the orientation. 
 ### Controllers & OLEDs
-**Flash your controllers before soldering.** [Firmware](https://github.com/ItsWaffIe/qmk_firmware/tree/waffle/keyboards/crkbd/rev1/common/keymaps/arm)
+**Flash your controllers before soldering.** - [Compiled](https://github.com/ItsWaffIe/waffle_corne/releases/tag/6f599cf) [Source](https://github.com/ItsWaffIe/qmk_firmware/tree/waffle/keyboards/crkbd/keymaps/arm)
 * Solder controllers in first (face down).
 * Solder OLED displays in after. 
 ### Encoders (optional)
