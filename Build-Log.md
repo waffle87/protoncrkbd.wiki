@@ -11,6 +11,8 @@ Item | Count
 [4.7k Pullup Resistors](https://www.aliexpress.com/item/32979849787.html) (4K7 one) | 2
 [AST1109MLTRQ Speakers](https://www.aliexpress.com/item/32558833519.html) | 2
 [128x32 OLED Display](https://www.aliexpress.com/item/32794209149.html) | 2 
+[MCU/OLED Sockets](https://www.aliexpress.com/item/32847384633.html) | 2 (40 pos. each, 48 needed)
+[OLED Socket](https://www.aliexpress.com/item/32855402975.html) | 1 (40 pos. each, 8 needed)
 Pimoroni Trackball [UK](https://shop.pimoroni.com/products/trackball-breakout) [EU](https://splitkb.com/collections/keyboard-parts/products/trackball-breakout) [NA](https://www.digikey.com/en/products/detail/pimoroni-ltd/PIM447/10246389) | 1
 
 ## Building
